@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-writing",
+      "description": "A close-up of a high-quality fountain pen resting on a dark navy desk next to a blank sheet of expensive paper.",
+      "imageUrl": "https://picsum.photos/seed/writing/1200/800",
+      "imageHint": "writing stationery"
+    }
+  ]
+}
